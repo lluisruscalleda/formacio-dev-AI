@@ -9,6 +9,7 @@ Short **case** write-ups (not numbered courses): real symptoms, scoped fixes, an
 | Case | Start here | Description |
 |------|------------|-------------|
 | [01 — EF analytics 45s → Dapper 2s](tests-audits-monitoring-cases/01-same-page-ef-analytics-to-dapper.md) | Performance audit on a booking platform: keep EF for CRUD, raw SQL only for heavy analytics. |
+| [02 — 200 OK, logic silent](tests-audits-monitoring-cases/02-fastapi-200-ok-silent-python-bugs.md) | FastAPI + SQLAlchemy: `commit`/`return`/`.first()`/defaults that fail without exceptions. |
 
 ## Courses
 
