@@ -2,6 +2,16 @@
 
 Markdown guides derived from shared training carousels: step-by-step topics with key points, examples, and exam tips.
 
+## Tests / audits / monitoring cases
+
+Short **case** write-ups (not numbered courses): real symptoms, scoped fixes, and lessons. Start at the [cases index](tests-audits-monitoring-cases/index.md).
+
+| Case | Start here | Description |
+|------|------------|-------------|
+| [01 — EF analytics 45s → Dapper 2s](tests-audits-monitoring-cases/01-same-page-ef-analytics-to-dapper.md) | Performance audit on a booking platform: keep EF for CRUD, raw SQL only for heavy analytics. |
+
+## Courses
+
 | Topic | Start here | Description |
 |-------|------------|-------------|
 | [Kafka data pipeline (15 steps)](kafka-pipeline/index.md) | End-to-end streaming analytics: sources → Kafka → PySpark → SQL → warehouse. |
