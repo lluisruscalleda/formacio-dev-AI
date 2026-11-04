@@ -87,4 +87,4 @@ Which checks do you enforce in CI for FastAPI (or Flask/Django) projects—Ruff 
 
 ---
 
-[← Case 01](01-same-page-ef-analytics-to-dapper.md) | [Cases index](index.md)
+[← Case 01](01-same-page-ef-analytics-to-dapper.md) | [Case 03 →](03-slower-app-too-many-db-reads.md) | [Cases index](index.md)
