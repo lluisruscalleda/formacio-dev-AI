@@ -12,7 +12,7 @@ Markdown guides derived from shared training carousels: step-by-step topics with
 | [AI agents for developers (18 steps)](ai-agents-for-developers/index.md) | Agent fundamentals, tools, RAG, workflows, guardrails, coding agents, and production checklist. |
 | [Cybersecurity notes (15 steps)](cybersecurity-notes/index.md) | CIA triad, threats and attacks, network/web security, crypto, OWASP, and secure coding. |
 | [Backend architecture patterns (7 steps)](backend-architecture-patterns/index.md) | Monolith, microservices, event-driven, serverless, layered, hexagonal, and CQRS — with diagrams and tradeoffs. |
-| [Backend & production engineering (111 topics)](backend-production-engineering/index.md) | @nataindata carousel: rate limiting through postmortems — resilience, data, deploys, observability, security, DR, networking, IaC, and incidents. |
+| [Backend & production engineering (111 topics)](backend-production-engineering/index.md) | rate limiting through postmortems — resilience, data, deploys, observability, security, DR, networking, IaC, and incidents. |
 | [Python handbook (15 steps)](python-handbook/index.md) | Basics through collections, files, exceptions, modules, packages, and virtual environments. |
 | [GraphQL notes (16 steps)](graphql-notes/index.md) | Schema SDL, queries, mutations, resolvers, N+1/DataLoader, pagination, errors, security, subscriptions, production. |
 | [Beginner agentic AI projects (6 steps)](beginner-agentic-ai-projects/index.md) | Five small Python agents: tool calling, RAG, planning, human approval, bug triage. |
