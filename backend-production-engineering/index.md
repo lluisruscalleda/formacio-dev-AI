@@ -2,7 +2,7 @@
 
 Formacio study document
 
-Structured from the **@nataindata** backend engineering carousel (topics 1–111): traffic control through postmortems. Each step has a short description, **key point**, **tip**, and code or diagrams where they clarify the idea. Text and Mermaid only — no image assets.
+Structured from a backend engineering carousel (topics 1–111): traffic control through postmortems. Each step has a short description, **key point**, **tip**, and code or diagrams where they clarify the idea. Text and Mermaid only — no image assets.
 
 ## How to use this course
 
