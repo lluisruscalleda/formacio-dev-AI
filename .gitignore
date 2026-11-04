@@ -1,1 +1,4 @@
 agent-tools/
+
+# Source carousel PNGs — content lives in Markdown only; do not commit.
+/assets/
